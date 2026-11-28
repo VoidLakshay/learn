@@ -30,3 +30,13 @@ localStorage. If the server is offline the app keeps working and syncs when it i
 ## Where the content lives
 - `client/src/data/roadmap.js` day-by-day roadmap
 - `client/src/data/tracks.js` tracks and topic lists (add new topics at the end of a list to keep saved progress)
+
+## Deploy (Render, one web service)
+- Build command: `npm install --include=dev && npm run build`
+- Start command: `npm start`
+- Environment: `APP_PASSWORD` = a password (the browser asks for it; username can be anything).
+- Health check path: `/api/health` (stays open so Render can check it).
+
+The free plan has no persistent disk, so `server/data/` is wiped on redeploy or sleep. The browser keeps its own
+copy and re-uploads it when the server comes back, and Settings has Export backup. For permanent server storage
+attach a Render disk mounted at `server/data`.
