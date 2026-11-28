@@ -1,6 +1,5 @@
 import express from "express";
 import cors from "cors";
-import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -34,22 +33,7 @@ const app = express();
 app.use(cors());
 app.use(express.json({ limit: "5mb" }));
 
-app.get("/api/health", (_req, res) => res.json({ ok: true })); // open so the host's health check works
-
-// Optional password lock for public deployments: set APP_PASSWORD and the browser asks for it (any username).
-const PASS = process.env.APP_PASSWORD;
-if (PASS) {
-  const want = Buffer.from(PASS);
-  app.use((req, res, next) => {
-    const [type, token] = (req.headers.authorization || "").split(" ");
-    if (type === "Basic" && token) {
-      const decoded = Buffer.from(token, "base64").toString();
-      const got = Buffer.from(decoded.slice(decoded.indexOf(":") + 1));
-      if (got.length === want.length && crypto.timingSafeEqual(got, want)) return next();
-    }
-    res.set("WWW-Authenticate", 'Basic realm="Learning Hub"').status(401).send("Password required");
-  });
-}
+app.get("/api/health", (_req, res) => res.json({ ok: true }));
 
 app.get("/api/state", (_req, res) => res.json(read()));
 

@@ -34,8 +34,7 @@ localStorage. If the server is offline the app keeps working and syncs when it i
 ## Deploy (Render, one web service)
 - Build command: `npm install --include=dev && npm run build`
 - Start command: `npm start`
-- Environment: `APP_PASSWORD` = a password (the browser asks for it; username can be anything).
-- Health check path: `/api/health` (stays open so Render can check it).
+- Health check path: `/api/health`.
 
 The free plan has no persistent disk, so `server/data/` is wiped on redeploy or sleep. The browser keeps its own
 copy and re-uploads it when the server comes back, and Settings has Export backup. For permanent server storage
