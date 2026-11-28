@@ -1,0 +1,17 @@
+node_modules/
+client/dist/
+dist/
+
+# personal progress data (saved by the server)
+server/data/
+
+# env / secrets
+.env
+.env.*
+*.pem
+
+# logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

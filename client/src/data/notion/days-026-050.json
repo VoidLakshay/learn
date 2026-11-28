@@ -1,0 +1,2075 @@
+{
+  "26": {
+    "header": "Phase 1 · Week 4 · Work day",
+    "milestone": "GenAI foundations (roadmap Weeks 1-4) done",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "LangChain + agents learning II: What an agent is vs a chain; tool use, planning, memory; ReAct / MRKL / Plan-and-Execute; OpenAI Functions vs Tools API; LangGraph intro",
+        "outcome": "1-page note",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Course Schedule II · Redundant Connection · Number of Connected Components in an Undirected Graph",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 8 part 2/3: Relying on synchronized clocks; Process pauses",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (26/50)",
+        "detail": "database/sql with Postgres: connect, insert, select",
+        "outcome": "1 row inserted and read back",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React internals II: Fiber and the render vs commit phases: draw render and commit phases for one update. Qs: What does Fiber change? / What happens in the commit phase?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "System Design",
+        "detail": "Replication (leader/follower, sync vs async, lag problems (DDIA Ch5))",
+        "outcome": "1 diagram + 3 interview answers written",
+        "checked": false
+      },
+      {
+        "label": "Job hunting",
+        "detail": "Networking: connect with 10 relevant engineers/recruiters and send 3 personalised messages",
+        "outcome": "10 + 3 logged in Networking & Referrals",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Technical communication: explain today's System Design or interview topic to a teammate (voice)",
+        "outcome": "recording reviewed",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Sampling and chops: chop one 4-bar sample 2 new ways",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: legs day (squat, Romanian deadlift, lunges, calf raises; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 26 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "27": {
+    "header": "Phase 1 · Week 4 · Long day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "LangChain internals: Trace one existing chain end to end, learn Runnable + LCEL, rewrite it in LCEL",
+        "outcome": "data-flow diagram + 1 note on what got simpler",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Graph Valid Tree · Word Ladder · Reconstruct Itinerary",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 8 part 3/3: Knowledge, truth and lies: quorums, fencing tokens; System models and correctness; Chapter summary",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap and mark Ch 8 done in the 1st-edition progress.",
+        "checked": false
+      },
+      {
+        "label": "Go (27/50)",
+        "detail": "CRUD for one table",
+        "outcome": "full CRUD through the API",
+        "checked": false
+      },
+      {
+        "label": "Rust (early, 2/8)",
+        "detail": "Book ch 2-3: guessing game, variables, functions",
+        "outcome": "guessing game runs",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React: concurrent features (transitions, Suspense, useDeferredValue): wrap a slow list filter in useTransition. Qs: What is a transition? / How does Suspense work?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup research",
+        "detail": "Razorpay: fill all 10 sections in Startup Research",
+        "outcome": "10 sections written",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Mock interview answer: 'Walk me through a project you built' on camera",
+        "outcome": "recording + 2 fixes",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "make something with Sampling and chops: chop one sample into a loop",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 27 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "28": {
+    "header": "Phase 1 · Week 4 · Recovery day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "ML theory (weekly backfill)",
+        "detail": "Evaluation metrics: MAE, MSE, RMSE, R2; precision, recall, F1, confusion matrix, ROC-AUC",
+        "outcome": "metrics table on a small classifier",
+        "checked": false
+      },
+      {
+        "label": "DSA (revisit)",
+        "detail": "re-solve 2 problems you got wrong or slow this week, no hints",
+        "outcome": "2 re-solved and timed",
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 9 part 1/4: Consistency guarantees; what makes a system linearizable; Relying on linearizability; implementing it",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (28/50)",
+        "detail": "Migrations and the repository pattern",
+        "outcome": "migration file + repository struct",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "State management: Redux vs Zustand vs Context: implement the same cart in 2 of them. Qs: Context vs Redux? / When is global state a mistake?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup spotting",
+        "detail": "find 1 startup (Product Hunt, YC list, Inc42, Entrackr, YourStory) and study one failure, pivot or user complaint about it; then think of 1 idea of your own",
+        "outcome": "3-line note + 1 row in Product Discovery (Idea, Problem, Target User)",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Writing practice: 120-word paragraph (journal or project update) using Prepositions of time and place",
+        "outcome": "written, 3 errors fixed",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "save and note what to improve in Sampling and chops: chop one sample into a loop",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Light movement: walk, stretch or sport",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Week 4 recap",
+        "outcome": "posted",
+        "checked": false
+      },
+      {
+        "label": "Rest and entertainment",
+        "detail": "no study after the weekly review; do something you enjoy and sleep on time",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Weekly Review",
+        "detail": "fill Week 4",
+        "outcome": "all questions answered",
+        "checked": false
+      },
+      {
+        "label": "Catch-up",
+        "detail": "clear anything unticked this week",
+        "outcome": null,
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "29": {
+    "header": "Phase 1 · Week 5 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Vector DBs properly: Learn what an embedding is geometrically, how HNSW works, cosine vs dot product; run raw Chroma queries",
+        "outcome": "find 1 bad result and explain why",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Min Cost to Connect All Points · Network Delay Time · Swim in Rising Water",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 9 part 2/4: The cost of linearizability: CAP; Ordering guarantees: causality, sequence numbers; Lamport timestamps; total order broadcast",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (29/50)",
+        "detail": "API tests with httptest",
+        "outcome": "5 handler tests passing",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React performance I: why components re-render: use the React DevTools Profiler on a slow page and record the top 3 slow renders. Qs: Why did this component re-render? / How do you find slow renders?",
+        "outcome": "3 slow renders listed with reasons, plus: each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Product",
+        "detail": "Show the PRD to 2 target users, collect changes, freeze MVP scope",
+        "outcome": "PRD v2",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Speaking (IELTS-style cue card): speak 2 min on today's AI/ML topic, play it back",
+        "outcome": "3 mistakes noted",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Melody and hook: write 2 alternative 4-bar melodies for the same chord pattern",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: push day (bench press, overhead press, incline dumbbell press, triceps pushdown; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 29 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "30": {
+    "header": "Phase 1 · Week 5 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Retrieval strategies: Learn MMR + hybrid (sparse+dense); swap your retriever on real Rajniti queries",
+        "outcome": "before/after comparison saved",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Alien Dictionary · Cheapest Flights Within K Stops · Climbing Stairs",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 9 part 3/4: Distributed transactions and 2PC; Distributed transactions in practice; Fault-tolerant consensus: Paxos, Raft, ZooKeeper",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (30/50)",
+        "detail": "Config from env and structured logging with slog",
+        "outcome": "config loaded from env, JSON logs printed",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React performance II: memo, useMemo, useCallback, and when they hurt: fix 2 of those renders with memo/useMemo/useCallback and measure. Qs: When does React.memo not help? / What is the cost of memoizing everything?",
+        "outcome": "before/after render counts recorded, plus: each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Job hunting",
+        "detail": "Apply to 5 tailored roles (customise resume + note), log each in Companies & Applications",
+        "outcome": "5 applications logged",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Grammar (Subject-verb agreement): study + write 10 sentences",
+        "outcome": "10 correct",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Melody and hook: write 2 alternative 4-bar melodies for the same chord pattern",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 30 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "31": {
+    "header": "Phase 2 · Week 5 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "LangGraph basics: Build a standalone 3-node graph classify_query → route → respond from scratch (StateGraph, add_node, add_edge, add_conditional_edges, compile)",
+        "outcome": "working query classifier",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Min Cost Climbing Stairs · House Robber · House Robber II",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 9 part 4/4: Membership and coordination services; Chapter summary",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap and mark Ch 9 done in the 1st-edition progress.",
+        "checked": false
+      },
+      {
+        "label": "Go (31/50)",
+        "detail": "Goroutines basics",
+        "outcome": "3 goroutines run and finish via WaitGroup",
+        "checked": false
+      },
+      {
+        "label": "Rust (early, 3/8)",
+        "detail": "Ownership (ch 4, part 1) with Rustlings",
+        "outcome": "10 ownership Rustlings done",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React performance III: list virtualization: render 10,000 rows with react-window and compare to naive rendering. Qs: How does virtualization work? / When would you use it?",
+        "outcome": "timings for naive vs virtualized recorded, plus: each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "System Design",
+        "detail": "Partitioning and consistent hashing (range vs hash, hot spots, rebalancing (DDIA Ch6))",
+        "outcome": "1 diagram + 3 interview answers written",
+        "checked": false
+      },
+      {
+        "label": "Startup spotting",
+        "detail": "find 1 startup (Product Hunt, YC list, Inc42, Entrackr, YourStory) and study how it got its first users; then think of 1 idea of your own",
+        "outcome": "3-line note + 1 row in Product Discovery (Idea, Problem, Target User)",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Vocabulary: 5 new words from today (technical or IELTS academic)",
+        "outcome": "each used in a spoken sentence",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "learn Melody and hook: write an 8-bar melody; add a dhol/tumbi-style element",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: pull day (lat pulldown or pull-ups, barbell row, face pulls, biceps curl; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 31 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "32": {
+    "header": "Phase 2 · Week 5 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "LangGraph memory: Port one politician agent to LangGraph with MemorySaver + a human-in-the-loop confirm node",
+        "outcome": "agent remembers a 3-turn chat",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Longest Palindromic Substring · Palindromic Substrings · Decode Ways",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 10 part 1/3: Batch processing with Unix tools; MapReduce and distributed filesystems",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (32/50)",
+        "detail": "Channels: buffered vs unbuffered",
+        "outcome": "producer/consumer program",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React performance IV: code splitting, lazy loading, bundle analysis: split one heavy route with React.lazy and inspect the bundle. Qs: How do you reduce bundle size? / What does Suspense do with lazy?",
+        "outcome": "bundle size before/after recorded, plus: each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Product",
+        "detail": "Product planning: milestone list, MVP feature list, tech choices with reasons",
+        "outcome": "plan page",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Listening: English tech talk/podcast",
+        "outcome": "3-line summary + 5 new phrases",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Melody and hook: write 2 alternative 4-bar melodies for the same chord pattern",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 32 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "33": {
+    "header": "Phase 2 · Week 5 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Tool use: Give the agent 2 tools (news fetch can be mock + DB query), handle tool failure with a retry node",
+        "outcome": "demo clip of a query through the graph",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Coin Change · Maximum Product Subarray · Word Break",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 10 part 2/3: MapReduce workflows; Reduce-side joins and grouping; Map-side joins",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (33/50)",
+        "detail": "select, timeouts and time.After",
+        "outcome": "a select that times out",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React performance V: images, fonts and Web Vitals on a real page: fix the LCP element (image sizing, preload, font-display). Qs: How do you improve LCP in a React app?",
+        "outcome": "LCP before/after recorded, plus: each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "System Design",
+        "detail": "Consistency and availability (CAP, PACELC, quorums, linearizability (DDIA Ch5, 9))",
+        "outcome": "1 diagram + 3 interview answers written",
+        "checked": false
+      },
+      {
+        "label": "Job hunting",
+        "detail": "Referral outreach: ask 3 people for a referral or intro, log in Networking & Referrals",
+        "outcome": "3 asks sent",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Technical communication: explain today's System Design or interview topic to a teammate (voice)",
+        "outcome": "recording reviewed",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Melody and hook: write 2 alternative 4-bar melodies for the same chord pattern",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: legs day (squat, Romanian deadlift, lunges, calf raises; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 33 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "34": {
+    "header": "Phase 2 · Week 5 · Long day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Week 1 consolidation: No new concepts: review Week 1 notes",
+        "outcome": "long-form post draft",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Longest Increasing Subsequence · Partition Equal Subset Sum · Unique Paths",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 10 part 3/3: Output of batch workflows; Beyond MapReduce: dataflow engines, Spark",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap and mark Ch 10 done in the 1st-edition progress.",
+        "checked": false
+      },
+      {
+        "label": "Go (34/50)",
+        "detail": "sync: WaitGroup and Mutex",
+        "outcome": "racy counter fixed with a mutex",
+        "checked": false
+      },
+      {
+        "label": "Rust (early, 4/8)",
+        "detail": "Borrowing and slices (ch 4, part 2)",
+        "outcome": "10 borrowing Rustlings done, 1 note on move vs borrow",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React performance VI: state colocation and context splitting: move state down / split a context to stop wide re-renders. Qs: What is state colocation? / How does Context cause re-renders?",
+        "outcome": "re-render count before/after recorded, plus: each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup research",
+        "detail": "Figma: fill all 10 sections in Startup Research",
+        "outcome": "10 sections written",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Mock interview answer: 'Tell me about a failure and what you learned' on camera",
+        "outcome": "recording + 2 fixes",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "make something with Melody and hook: write an 8-bar melody; add a dhol/tumbi-style element",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 34 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "35": {
+    "header": "Phase 2 · Week 5 · Recovery day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "ML theory (weekly backfill)",
+        "detail": "Model selection: Train/test split, cross-validation, bias-variance, over/underfitting, L1/L2 regularization",
+        "outcome": "1 plot showing both fits",
+        "checked": false
+      },
+      {
+        "label": "DSA (revisit)",
+        "detail": "re-solve 2 problems you got wrong or slow this week, no hints",
+        "outcome": "2 re-solved and timed",
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 11 part 1/3: Transmitting event streams: message brokers; Partitioned logs: Kafka; Databases and streams: change data capture",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (35/50)",
+        "detail": "Race detector",
+        "outcome": "go test -race clean on your code",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "React performance VII: optimise one real slow page end to end: profile, fix top 3 issues, run Lighthouse before and after. Qs: Walk me through how you would fix a slow React page.",
+        "outcome": "Lighthouse + Profiler before/after saved, plus: each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup spotting",
+        "detail": "find 1 startup (Product Hunt, YC list, Inc42, Entrackr, YourStory) and study one failure, pivot or user complaint about it; then think of 1 idea of your own",
+        "outcome": "3-line note + 1 row in Product Discovery (Idea, Problem, Target User)",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Writing practice: 120-word paragraph (journal or project update) using Subject-verb agreement",
+        "outcome": "written, 3 errors fixed",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "save and note what to improve in Melody and hook: write an 8-bar melody; add a dhol/tumbi-style element",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Light movement: walk, stretch or sport",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Week 5 recap",
+        "outcome": "posted",
+        "checked": false
+      },
+      {
+        "label": "Rest and entertainment",
+        "detail": "no study after the weekly review; do something you enjoy and sleep on time",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Weekly Review",
+        "detail": "fill Week 5",
+        "outcome": "all questions answered",
+        "checked": false
+      },
+      {
+        "label": "Catch-up",
+        "detail": "clear anything unticked this week",
+        "outcome": null,
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "36": {
+    "header": "Phase 2 · Week 6 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Multi-agent patterns: Learn Supervisor / Subgraph / Handoff, draw Rajniti's multi-agent map on paper",
+        "outcome": "1 diagram",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Longest Common Subsequence · Best Time to Buy and Sell Stock with Cooldown · Coin Change II",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 11 part 2/3: Event sourcing; Processing streams: uses, reasoning about time",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (36/50)",
+        "detail": "context: cancellation and deadlines",
+        "outcome": "a request that cancels on timeout",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Next.js: app router and server vs client components: build a page with one server and one client component. Qs: Server vs client components? / When do you need 'use client'?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Product",
+        "detail": "System architecture: diagram (client, API, DB, cache/queue if needed)",
+        "outcome": "diagram saved",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Speaking (IELTS-style cue card): speak 2 min on today's AI/ML topic, play it back",
+        "outcome": "3 mistakes noted",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Beat arrangement: rearrange yesterday's loop into intro/verse/hook on the playlist",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: push day (bench press, overhead press, incline dumbbell press, triceps pushdown; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 36 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "37": {
+    "header": "Phase 2 · Week 6 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "A2A protocol: Learn Agent Cards, Task protocol, JSON-RPC; make Data Agent and Q&A Agent talk via A2A (stripped down is fine)",
+        "outcome": "proof of concept runs",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Target Sum · Interleaving String · Longest Increasing Path in a Matrix",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 11 part 3/3: Windows and stream joins; Fault tolerance in stream processing; Chapter summary",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap and mark Ch 11 done in the 1st-edition progress.",
+        "checked": false
+      },
+      {
+        "label": "Go (37/50)",
+        "detail": "Worker pool",
+        "outcome": "5 workers process 50 jobs",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Next.js: data fetching and caching: fetch data in a server component and control its caching. Qs: How does caching work in Next.js? / revalidate vs no-store?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Job hunting",
+        "detail": "Follow-up on applications older than a week and log responses",
+        "outcome": "follow-ups sent + statuses updated",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Grammar (Conditionals): study + write 10 sentences",
+        "outcome": "10 correct",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Beat arrangement: rearrange yesterday's loop into intro/verse/hook on the playlist",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 37 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "38": {
+    "header": "Phase 2 · Week 6 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Supervisor in Rajniti: Build a supervisor graph routing to data-fetch / Q&A / report agents",
+        "outcome": "one query handled end to end",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Distinct Subsequences · Edit Distance · Burst Balloons",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 12 part 1/3: Data integration: combining specialised tools; Unbundling databases",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (38/50)",
+        "detail": "Pipelines: fan-out and fan-in",
+        "outcome": "3-stage pipeline runs",
+        "checked": false
+      },
+      {
+        "label": "Rust (early, 5/8)",
+        "detail": "Structs and methods (ch 5)",
+        "outcome": "a struct with 2 methods",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "SSR, CSR, SSG, ISR and hydration: build one page in each mode and compare responses. Qs: SSR vs SSG vs ISR? / What is a hydration mismatch?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "System Design",
+        "detail": "Message queues and pub/sub (queue vs topic, ordering, retries)",
+        "outcome": "1 diagram + 3 interview answers written",
+        "checked": false
+      },
+      {
+        "label": "Startup spotting",
+        "detail": "find 1 startup (Product Hunt, YC list, Inc42, Entrackr, YourStory) and study how it got its first users; then think of 1 idea of your own",
+        "outcome": "3-line note + 1 row in Product Discovery (Idea, Problem, Target User)",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Vocabulary: 5 new words from today (technical or IELTS academic)",
+        "outcome": "each used in a spoken sentence",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "learn Beat arrangement: build a full 16-bar beat with intro/verse/hook",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: pull day (lat pulldown or pull-ups, barbell row, face pulls, biceps curl; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 38 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "39": {
+    "header": "Phase 2 · Week 6 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Observability + evals: Connect LangSmith to the full flow, read traces, write 10 test queries with expected answers",
+        "outcome": "pass rate recorded",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Regular Expression Matching · Maximum Subarray · Jump Game",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 12 part 2/3: Designing applications around dataflow; Aiming for correctness: end-to-end argument",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (39/50)",
+        "detail": "Concurrent URL fetcher",
+        "outcome": "fetch 10 URLs faster than sequential, timings noted",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Next.js: middleware, route handlers, image and font optimisation: add a middleware redirect and next/image. Qs: What can middleware do? / How does next/image help performance?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Product",
+        "detail": "Database design: entities, relationships, indexes",
+        "outcome": "schema written",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Listening: English tech talk/podcast",
+        "outcome": "3-line summary + 5 new phrases",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Beat arrangement: rearrange yesterday's loop into intro/verse/hook on the playlist",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 39 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "40": {
+    "header": "Phase 2 · Week 6 · Work day",
+    "milestone": "DDIA 1st edition complete",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Buffer: finish builds: Finish any incomplete build from earlier AI days",
+        "outcome": "every earlier AI task has working code",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Jump Game II · Gas Station · Hand of Straights",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (Readest, 1st edition)",
+        "detail": "Ch 12 part 3/3: Doing the right thing: ethics of data; Chapter summary",
+        "outcome": "read it (1st edition only), 3 takeaways written in DDIA Roadmap and mark Ch 12 done in the 1st-edition progress.",
+        "checked": false
+      },
+      {
+        "label": "Go (40/50)",
+        "detail": "errgroup and basic rate limiting",
+        "outcome": "rate-limited concurrent fetcher",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Node.js: event loop phases: map timers, I/O, setImmediate, nextTick order with a snippet. Qs: Explain the Node event loop phases. / nextTick vs setImmediate?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "System Design",
+        "detail": "Log-based brokers and delivery guarantees (Kafka-style logs, at-least/at-most/exactly-once, idempotency (DDIA Ch11))",
+        "outcome": "1 diagram + 3 interview answers written",
+        "checked": false
+      },
+      {
+        "label": "Job hunting",
+        "detail": "Networking: 10 new connections + 3 personalised messages",
+        "outcome": "logged",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Technical communication: explain today's System Design or interview topic to a teammate (voice)",
+        "outcome": "recording reviewed",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Beat arrangement: rearrange yesterday's loop into intro/verse/hook on the playlist",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: legs day (squat, Romanian deadlift, lunges, calf raises; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 40 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "41": {
+    "header": "Phase 2 · Week 6 · Long day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Agents capstone: Write up the full agent architecture you built",
+        "outcome": "architecture diagram + post ready",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Merge Triplets to Form Target Triplet · Partition Labels · Valid Parenthesis String",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 1 'Trade-Offs in Data Systems Architecture', first third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (41/50)",
+        "detail": "Product service in Go I: pick one small service (rate limiter or background worker) and write its design",
+        "outcome": "design note + project skeleton",
+        "checked": false
+      },
+      {
+        "label": "Rust (early, 6/8)",
+        "detail": "Enums, match, Option (ch 6)",
+        "outcome": "enum-based state machine runs",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Node.js: streams, buffers, worker threads, cluster: stream a large file through a transform. Qs: Why use streams? / Worker threads vs cluster?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup research",
+        "detail": "Cloudflare: fill all 10 sections in Startup Research",
+        "outcome": "10 sections written",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Mock interview answer: 'Why do you want this role?' on camera",
+        "outcome": "recording + 2 fixes",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "make something with Beat arrangement: build a full 16-bar beat with intro/verse/hook",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 41 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "42": {
+    "header": "Phase 2 · Week 6 · Recovery day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "ML theory (weekly backfill)",
+        "detail": "Unsupervised learning: K-Means, hierarchical clustering, PCA, t-SNE",
+        "outcome": "clusters plotted on one dataset",
+        "checked": false
+      },
+      {
+        "label": "DSA (revisit)",
+        "detail": "re-solve 2 problems you got wrong or slow this week, no hints",
+        "outcome": "2 re-solved and timed",
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 1 'Trade-Offs in Data Systems Architecture', middle third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (42/50)",
+        "detail": "Product service II: core logic",
+        "outcome": "core logic works with a test",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Node.js: memory leaks and profiling: find a planted leak with a heap snapshot. Qs: How do you debug a memory leak?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup spotting",
+        "detail": "find 1 startup (Product Hunt, YC list, Inc42, Entrackr, YourStory) and study one failure, pivot or user complaint about it; then think of 1 idea of your own",
+        "outcome": "3-line note + 1 row in Product Discovery (Idea, Problem, Target User)",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Writing practice: 120-word paragraph (journal or project update) using Conditionals",
+        "outcome": "written, 3 errors fixed",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "save and note what to improve in Beat arrangement: build a full 16-bar beat with intro/verse/hook",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Light movement: walk, stretch or sport",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Week 6 recap",
+        "outcome": "posted",
+        "checked": false
+      },
+      {
+        "label": "Rest and entertainment",
+        "detail": "no study after the weekly review; do something you enjoy and sleep on time",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Weekly Review",
+        "detail": "fill Week 6",
+        "outcome": "all questions answered",
+        "checked": false
+      },
+      {
+        "label": "Catch-up",
+        "detail": "clear anything unticked this week",
+        "outcome": null,
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "43": {
+    "header": "Phase 2 · Week 7 · Work day",
+    "milestone": "14-day agents block done",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Rajniti architecture demo: Record a short walkthrough (screen + voice) of the agent architecture you built so far (roadmap Days 12-14: capstone post / live demo)",
+        "outcome": "1 demo clip saved",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Insert Interval · Merge Intervals · Non-overlapping Intervals",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 1 'Trade-Offs in Data Systems Architecture', last third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap; mark Ch 1 done in the 2nd-edition progress (rough 1st-edition counterpart: Ch 1).",
+        "checked": false
+      },
+      {
+        "label": "Go (43/50)",
+        "detail": "Product service III: HTTP API",
+        "outcome": "2 endpoints answering",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Express: middleware chain and routing: build 3 middlewares and trace their order. Qs: How does the middleware chain work? / How do you handle errors in Express?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Product",
+        "detail": "API design: endpoints, request/response, errors",
+        "outcome": "API spec written",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Speaking (IELTS-style cue card): speak 2 min on today's AI/ML topic, play it back",
+        "outcome": "3 mistakes noted",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Haryanvi lyric writing: write 4 Haryanvi bars about today's vlog",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: push day (bench press, overhead press, incline dumbbell press, triceps pushdown; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 43 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "44": {
+    "header": "Phase 2 · Week 7 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Mini: RAG Explainer Bot: RAG + ChromaDB: upload a PDF (e.g. a party manifesto), ask questions, retrieve by similarity",
+        "outcome": "5 test questions answered with sources",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Meeting Rooms · Meeting Rooms II · Minimum Interval to Include Each Query",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 2 'Defining Nonfunctional Requirements', first third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (44/50)",
+        "detail": "Product service IV: persistence",
+        "outcome": "data stored in Postgres",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "REST API design: resources, status codes, idempotency: design 6 endpoints for your product with correct verbs and codes. Qs: PUT vs PATCH? / What is idempotency?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Job hunting",
+        "detail": "Interview prep for the companies you applied to: read their product and engineering blog, prepare 3 questions",
+        "outcome": "notes saved",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Grammar (Passive voice): study + write 10 sentences",
+        "outcome": "10 correct",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Haryanvi lyric writing: write 4 Haryanvi bars about today's vlog",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 44 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "45": {
+    "header": "Phase 2 · Week 7 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Mini: LangGraph Flow Builder: Pipeline Question → RAG → Summary → Validation, shown visually",
+        "outcome": "graph visual + 1 run",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Rotate Image · Spiral Matrix · Set Matrix Zeroes",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 2 'Defining Nonfunctional Requirements', middle third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (45/50)",
+        "detail": "Product service V: tests",
+        "outcome": "service tests passing",
+        "checked": false
+      },
+      {
+        "label": "Rust (early, 7/8)",
+        "detail": "Collections: Vec, HashMap, String (ch 8)",
+        "outcome": "word-count program in Rust",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "API validation, error handling and pagination: add validation and cursor pagination to one endpoint. Qs: Offset vs cursor pagination? / How do you structure error responses?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "System Design",
+        "detail": "Event-driven architecture, CQRS, event sourcing (when each pays off (DDIA Ch11))",
+        "outcome": "1 diagram + 3 interview answers written",
+        "checked": false
+      },
+      {
+        "label": "Startup spotting",
+        "detail": "find 1 startup (Product Hunt, YC list, Inc42, Entrackr, YourStory) and study how it got its first users; then think of 1 idea of your own",
+        "outcome": "3-line note + 1 row in Product Discovery (Idea, Problem, Target User)",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Vocabulary: 5 new words from today (technical or IELTS academic)",
+        "outcome": "each used in a spoken sentence",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "learn Haryanvi lyric writing: write 8 bars in Haryanvi, focus on flow and punchlines",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: pull day (lat pulldown or pull-ups, barbell row, face pulls, biceps curl; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 45 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "46": {
+    "header": "Phase 2 · Week 7 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Mini: LangSmith Playground: Trace yesterday's LangGraph in LangSmith, read traces, latency, cost",
+        "outcome": "3 observations written",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Happy Number · Plus One · Pow(x, n)",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 2 'Defining Nonfunctional Requirements', last third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap; mark Ch 2 done in the 2nd-edition progress (rough 1st-edition counterpart: Ch 1).",
+        "checked": false
+      },
+      {
+        "label": "Go (46/50)",
+        "detail": "Product service VI: graceful shutdown with signals",
+        "outcome": "clean shutdown on Ctrl-C",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Authentication: sessions vs JWT: implement both on a toy login. Qs: JWT vs sessions? / Where do you store tokens safely?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Product",
+        "detail": "Set up repo, env, CI, migrations, health-check endpoint",
+        "outcome": "CI green",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Listening: English tech talk/podcast",
+        "outcome": "3-line summary + 5 new phrases",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Haryanvi lyric writing: write 4 Haryanvi bars about today's vlog",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 46 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "47": {
+    "header": "Phase 2 · Week 7 · Work day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Mini: MCP Tool Server: CLI that routes a query to summarizer / fact-checker / news-fetcher agent (stub Perplexity) using MCP + LangGraph",
+        "outcome": "3 routed queries work",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Multiply Strings · Detect Squares · Single Number",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 3 'Data Models and Query Languages', first third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (47/50)",
+        "detail": "Product service VII: Dockerfile and docker compose",
+        "outcome": "service runs in Docker",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "OAuth2/OIDC, refresh tokens and RBAC: draw the authorization-code flow; add a role check. Qs: How does OAuth2 work? / How do refresh tokens work?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "System Design",
+        "detail": "Microservices, sagas, outbox, 2PC (monolith vs microservices, distributed transactions (DDIA Ch7, 9))",
+        "outcome": "1 diagram + 3 interview answers written",
+        "checked": false
+      },
+      {
+        "label": "Job hunting",
+        "detail": "Apply to 5 tailored roles (customise resume + note), log each in Companies & Applications",
+        "outcome": "5 applications logged",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Technical communication: explain today's System Design or interview topic to a teammate (voice)",
+        "outcome": "recording reviewed",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Haryanvi lyric writing: write 4 Haryanvi bars about today's vlog",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: legs day (squat, Romanian deadlift, lunges, calf raises; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 47 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "48": {
+    "header": "Phase 2 · Week 7 · Long day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Mini: Vector Dashboard: Vector DB + FastAPI dashboard showing documents in Chroma and similarity scores per query",
+        "outcome": "scores shown for 3 queries",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Number of 1 Bits · Counting Bits · Reverse Bits",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 3 'Data Models and Query Languages', middle third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (48/50)",
+        "detail": "Profiling with pprof",
+        "outcome": "1 CPU profile read, 1 hotspot noted",
+        "checked": false
+      },
+      {
+        "label": "Rust (early, 8/8)",
+        "detail": "Error handling: Result and the ? operator (ch 9)",
+        "outcome": "file reader returning Result",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "PostgreSQL: joins, indexes, EXPLAIN: run EXPLAIN on a slow query, add an index, re-run. Qs: How do indexes work and when do they hurt? / What does EXPLAIN tell you?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup research",
+        "detail": "Postman: fill all 10 sections in Startup Research",
+        "outcome": "10 sections written",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Mock interview answer: 'Explain a technical concept to a non-technical person' on camera",
+        "outcome": "recording + 2 fixes",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "make something with Haryanvi lyric writing: write 8 bars in Haryanvi, focus on flow and punchlines",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 48 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "49": {
+    "header": "Phase 2 · Week 7 · Recovery day",
+    "milestone": "",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "ML theory (weekly backfill)",
+        "detail": "Neural network foundations: Perceptron, activations (ReLU, sigmoid, tanh, softmax), forward propagation, backpropagation, weight init",
+        "outcome": "tiny network trained by hand/in code",
+        "checked": false
+      },
+      {
+        "label": "DSA (revisit)",
+        "detail": "re-solve 2 problems you got wrong or slow this week, no hints",
+        "outcome": "2 re-solved and timed",
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 3 'Data Models and Query Languages', last third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap; mark Ch 3 done in the 2nd-edition progress (rough 1st-edition counterpart: Ch 2).",
+        "checked": false
+      },
+      {
+        "label": "Go (49/50)",
+        "detail": "Read real Go code: pick a small open-source repo or net/http examples",
+        "outcome": "3 patterns noted",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "PostgreSQL: transactions, isolation levels, the N+1 problem: reproduce N+1 and fix it with a join. Qs: What is the N+1 problem? / What do isolation levels prevent?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Startup spotting",
+        "detail": "find 1 startup (Product Hunt, YC list, Inc42, Entrackr, YourStory) and study one failure, pivot or user complaint about it; then think of 1 idea of your own",
+        "outcome": "3-line note + 1 row in Product Discovery (Idea, Problem, Target User)",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Writing practice: 120-word paragraph (journal or project update) using Passive voice",
+        "outcome": "written, 3 errors fixed",
+        "checked": false
+      },
+      {
+        "label": "Music (FL Studio, Haryanvi hip-hop)",
+        "detail": "save and note what to improve in Haryanvi lyric writing: write 8 bars in Haryanvi, focus on flow and punchlines",
+        "outcome": "1 idea made or finished and saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Light movement: walk, stretch or sport",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Week 7 recap",
+        "outcome": "posted",
+        "checked": false
+      },
+      {
+        "label": "Rest and entertainment",
+        "detail": "no study after the weekly review; do something you enjoy and sleep on time",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Weekly Review",
+        "detail": "fill Week 7",
+        "outcome": "all questions answered",
+        "checked": false
+      },
+      {
+        "label": "Catch-up",
+        "detail": "clear anything unticked this week",
+        "outcome": null,
+        "checked": false
+      }
+    ],
+    "extra": ""
+  },
+  "50": {
+    "header": "Phase 2 · Week 8 · Work day",
+    "milestone": "NeetCode Round 1 complete (150/150) + Go core (50 sessions) done",
+    "done": false,
+    "date": null,
+    "tasks": [
+      {
+        "label": "Daily plan",
+        "detail": "write today's 3 priorities here and tick them off tonight",
+        "outcome": "3 priorities set + checked at night",
+        "checked": false
+      },
+      {
+        "label": "RightFit internship",
+        "detail": "6-hour working day",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "AI/ML (roadmap)",
+        "detail": "Mini: LlamaIndex Explorer: Rebuild the same PDF bot in LlamaIndex (nodes, query engine, metadata filtering), compare with Chroma",
+        "outcome": "comparison note",
+        "checked": false
+      },
+      {
+        "label": "DSA R1 (solve + understand the pattern)",
+        "detail": "Missing Number · Sum of Two Integers · Reverse Integer",
+        "outcome": null,
+        "checked": false
+      },
+      {
+        "label": "DDIA (2nd edition, 2026)",
+        "detail": "Ch 4 'Storage and Retrieval', first third",
+        "outcome": "read it (2nd edition only, do not open the 1st), 3 takeaways in DDIA Roadmap.",
+        "checked": false
+      },
+      {
+        "label": "Go (50/50)",
+        "detail": "Go checkpoint: write a 1-page Go cheat sheet and list 5 weak spots",
+        "outcome": "cheat sheet + weak-spot list saved",
+        "checked": false
+      },
+      {
+        "label": "Technical Interview Preparation",
+        "detail": "Prisma: schema, migrations, relations, pitfalls: model 3 related tables and run a migration. Qs: Prisma vs raw SQL? / How do migrations work?",
+        "outcome": "each answered aloud in 2 min, recorded, 1 gap noted",
+        "checked": false
+      },
+      {
+        "label": "Product",
+        "detail": "Backend: authentication and authorization (signup, login, roles)",
+        "outcome": "auth works with tests",
+        "checked": false
+      },
+      {
+        "label": "English",
+        "detail": "Re-record the same 2-min introduction, compare with Day 1",
+        "outcome": "3 improvements + 3 mistakes listed",
+        "checked": false
+      },
+      {
+        "label": "Music (daily drill)",
+        "detail": "Writing a full verse: write the second half of your verse with a different rhyme scheme",
+        "outcome": "1 loop or clip saved",
+        "checked": false
+      },
+      {
+        "label": "Fitness",
+        "detail": "Gym: push day (bench press, overhead press, incline dumbbell press, triceps pushdown; 3 sets each)",
+        "outcome": "done",
+        "checked": false
+      },
+      {
+        "label": "Vlog (Account 1)",
+        "detail": "Day 50 episode (1 win, 1 failure)",
+        "outcome": "posted",
+        "checked": false
+      }
+    ],
+    "extra": ""
+  }
+}

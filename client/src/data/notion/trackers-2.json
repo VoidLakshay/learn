@@ -1,0 +1,415 @@
+{
+  "startupResearch": {
+    "title": "Startup Research",
+    "schema": [
+      {
+        "name": "Startup",
+        "type": "title",
+        "options": []
+      },
+      {
+        "name": "Plan Day",
+        "type": "number",
+        "options": []
+      },
+      {
+        "name": "Region",
+        "type": "select",
+        "options": [
+          "India",
+          "Global"
+        ]
+      },
+      {
+        "name": "Status",
+        "type": "select",
+        "options": [
+          "Not started",
+          "Researching",
+          "Written up"
+        ]
+      },
+      {
+        "name": "Why study this",
+        "type": "text",
+        "options": []
+      }
+    ],
+    "rows": [
+      {
+        "Startup": "Vercel",
+        "Plan Day": 55,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Next.js and the frontend cloud; ties to your frontend track.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a95681048864f12185f2d174"
+      },
+      {
+        "Startup": "Postman",
+        "Plan Day": 48,
+        "Region": "India",
+        "Status": "Not started",
+        "Why study this": "API tooling company founded in India; relevant to backend work.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a956810790bdd3bf6e54107a"
+      },
+      {
+        "Startup": "Supabase",
+        "Plan Day": 97,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Open-source Postgres-based backend; matches your backend stack.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a95681098c12c78bca18a650"
+      },
+      {
+        "Startup": "Airbnb",
+        "Plan Day": 69,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Two-sided marketplace, trust and growth.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a956810e9140c1c552c8cfe5"
+      },
+      {
+        "Startup": "Zerodha",
+        "Plan Day": 13,
+        "Region": "India",
+        "Status": "Not started",
+        "Why study this": "Bootstrapped Indian broker known for lean, tech-led operations.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a956811cb553fa39aa5f05b9"
+      },
+      {
+        "Startup": "Zoho",
+        "Plan Day": 83,
+        "Region": "India",
+        "Status": "Not started",
+        "Why study this": "Bootstrapped Indian software suite with its own full stack.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a956813b84e1ff2e7bdfeb7b"
+      },
+      {
+        "Startup": "Razorpay",
+        "Plan Day": 27,
+        "Region": "India",
+        "Status": "Not started",
+        "Why study this": "Payments infrastructure for Indian businesses.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a956813e9433fca94cbb1ae0"
+      },
+      {
+        "Startup": "Freshworks",
+        "Plan Day": 90,
+        "Region": "India",
+        "Status": "Not started",
+        "Why study this": "India-founded SaaS that scaled globally.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a95681499830ee60cc567984"
+      },
+      {
+        "Startup": "Datadog",
+        "Plan Day": 62,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Observability at scale; ties to System Design observability.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a9568156b109e163a6a9e2d0"
+      },
+      {
+        "Startup": "Stripe",
+        "Plan Day": 6,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "API-first payments; developer experience as product.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a956816f9f64d177a4ff1507"
+      },
+      {
+        "Startup": "Linear",
+        "Plan Day": 20,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Product craft and speed in issue tracking.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a95681809e7aeab8798e9e79"
+      },
+      {
+        "Startup": "Figma",
+        "Plan Day": 34,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Real-time collaborative design running in the browser.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a95681a5a905de9bc597f449"
+      },
+      {
+        "Startup": "Cloudflare",
+        "Plan Day": 41,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Edge network, CDN, security and Workers; ties to System Design.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a95681a895a9db5edcddb6c9"
+      },
+      {
+        "Startup": "Notion",
+        "Plan Day": 76,
+        "Region": "Global",
+        "Status": "Not started",
+        "Why study this": "Block-based product and how it grew; you use it daily.",
+        "body": "## 1. Founders and founding story\n\n## 2. Original problem\n\n## 3. Product and its features\n\n## 4. Target customers\n\n## 5. Business model and revenue\n\n## 6. Technology and architecture\n\n## 7. Competitors\n\n## 8. Growth strategy\n\n## 9. Key product decisions\n\n## 10. What I can learn as a software engineer and future founder",
+        "notionUrl": "https://app.notion.com/p/415234e8a95681f38943ee03accf49aa"
+      }
+    ]
+  },
+  "productDiscovery": {
+    "title": "Product Discovery",
+    "schema": [
+      {
+        "name": "Idea",
+        "type": "title",
+        "options": []
+      },
+      {
+        "name": "Problem",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Target User",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Pain (1-5)",
+        "type": "number",
+        "options": []
+      },
+      {
+        "name": "Frequency (1-5)",
+        "type": "number",
+        "options": []
+      },
+      {
+        "name": "Will they use/pay (1-5)",
+        "type": "number",
+        "options": []
+      },
+      {
+        "name": "Feasible in 100 days (1-5)",
+        "type": "number",
+        "options": []
+      },
+      {
+        "name": "Competitors",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Users interviewed",
+        "type": "number",
+        "options": []
+      },
+      {
+        "name": "Decision",
+        "type": "select",
+        "options": [
+          "Candidate",
+          "Shortlisted",
+          "Selected",
+          "Dropped"
+        ]
+      }
+    ],
+    "rows": []
+  },
+  "companies": {
+    "title": "Companies & Applications",
+    "schema": [
+      {
+        "name": "Company - Role",
+        "type": "title",
+        "options": []
+      },
+      {
+        "name": "Company",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Role Type",
+        "type": "select",
+        "options": [
+          "SWE Intern",
+          "Full Stack",
+          "Backend",
+          "Frontend",
+          "AI/ML"
+        ]
+      },
+      {
+        "name": "Stage",
+        "type": "select",
+        "options": [
+          "Target",
+          "Opening found",
+          "Applied",
+          "Referral asked",
+          "Recruiter talk",
+          "Interview",
+          "Offer",
+          "Rejected",
+          "No reply"
+        ]
+      },
+      {
+        "name": "Applied On",
+        "type": "date",
+        "options": []
+      },
+      {
+        "name": "Next Follow-up",
+        "type": "date",
+        "options": []
+      },
+      {
+        "name": "Job Link",
+        "type": "url",
+        "options": []
+      },
+      {
+        "name": "Referral / Contact",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Interview Round",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Interview Feedback",
+        "type": "text",
+        "options": []
+      }
+    ],
+    "rows": []
+  },
+  "networking": {
+    "title": "Networking & Referrals",
+    "schema": [
+      {
+        "name": "Person",
+        "type": "title",
+        "options": []
+      },
+      {
+        "name": "Company",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Role",
+        "type": "text",
+        "options": []
+      },
+      {
+        "name": "Channel",
+        "type": "select",
+        "options": [
+          "LinkedIn",
+          "Email",
+          "X / Twitter",
+          "Instagram",
+          "College / Friend",
+          "Recruiter"
+        ]
+      },
+      {
+        "name": "Status",
+        "type": "select",
+        "options": [
+          "To message",
+          "Messaged",
+          "Replied",
+          "Referral given",
+          "Gone cold"
+        ]
+      },
+      {
+        "name": "Last Contact",
+        "type": "date",
+        "options": []
+      },
+      {
+        "name": "Next Follow-up",
+        "type": "date",
+        "options": []
+      },
+      {
+        "name": "Notes",
+        "type": "text",
+        "options": []
+      }
+    ],
+    "rows": []
+  },
+  "content": {
+    "title": "Content Tracker",
+    "schema": [
+      {
+        "name": "Title",
+        "type": "title",
+        "options": []
+      },
+      {
+        "name": "Account",
+        "type": "select",
+        "options": [
+          "Account 1 - Journey Vlog",
+          "Account 2 - Educational",
+          "Comedy Reel"
+        ]
+      },
+      {
+        "name": "Format",
+        "type": "select",
+        "options": [
+          "Reel",
+          "Video",
+          "Post",
+          "Carousel"
+        ]
+      },
+      {
+        "name": "Link",
+        "type": "url",
+        "options": []
+      },
+      {
+        "name": "Plan Day",
+        "type": "number",
+        "options": []
+      },
+      {
+        "name": "Status",
+        "type": "select",
+        "options": [
+          "Idea",
+          "Scripted",
+          "Recorded",
+          "Edited",
+          "Posted"
+        ]
+      },
+      {
+        "name": "Topic (must be already learned)",
+        "type": "text",
+        "options": []
+      }
+    ],
+    "rows": []
+  }
+}
